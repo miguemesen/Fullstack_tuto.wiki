@@ -22,3 +22,16 @@ Log into postgres server with user
 `psql postgres -U $userName$`
 
 ***
+
+List users and their roles
+
+`\du`
+
+***
+
+Exit postgres
+
+`\q`
+
+***
+
