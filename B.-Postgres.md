@@ -35,3 +35,20 @@ Exit postgres
 
 ***
 
+List databases
+
+`\l+`
+
+***
+
+Use database
+
+`\c $DB_Name$`
+
+***
+
+Show DB tables
+
+`\dt+`
+
+***
