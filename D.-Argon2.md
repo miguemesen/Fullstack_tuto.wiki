@@ -1,1 +1,1 @@
-.
+Used to hash our users passwords.
