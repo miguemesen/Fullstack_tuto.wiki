@@ -1,1 +1,3 @@
-Using express sessions
+Start redis server with
+
+`redis-server`
